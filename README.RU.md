@@ -440,3 +440,7 @@ HP Slate 7 2800 с точно совпадающей прошивкой. Сде�
 Исследование безопасности и документация выполнены при содействии OpenAI Codex
 на базе [GPT-5.6 Sol](https://developers.openai.com/api/docs/models/gpt-5.6-sol)
 с доступом к возможностям кибербезопасности Daybreak Blue.
+
+---
+
+Репозитории проекта: [основной](https://code.popov.link/valentineus/hp-slate7-root-kit) · [GitHub](https://github.com/valentineus/hp-slate7-root-kit) · [зеркало только для чтения](https://git.popov.link/popov.link/hp-slate7-root-kit/)

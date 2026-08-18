@@ -443,3 +443,7 @@ important data, and do not use it on devices belonging to other people.
 Security research and documentation were completed with assistance from
 OpenAI Codex, powered by [GPT-5.6 Sol](https://developers.openai.com/api/docs/models/gpt-5.6-sol)
 with Daybreak Blue cybersecurity access.
+
+---
+
+Repository locations: [canonical source](https://code.popov.link/valentineus/hp-slate7-root-kit) · [github](https://github.com/valentineus/hp-slate7-root-kit) · [read-only mirror](https://git.popov.link/popov.link/hp-slate7-root-kit/)
